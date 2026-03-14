@@ -1,5 +1,5 @@
 {
     "dockerComposeFile": "../docker-compose.yml",
-    "service": "mypython",
+    "service": "mydoxygen",
     "workspaceFolder": "/mnt"
 }

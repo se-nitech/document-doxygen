@@ -1,25 +1,12 @@
 {
     "recommendations": [
         "cschlosser.doxdocgen",
-        "davidanson.vscode-markdownlint",
-        "esbenp.prettier-vscode",
         "jbenden.c-cpp-flylint",
-        "lextudio.restructuredtext",
         "mhutchie.git-graph",
         "ms-ceintl.vscode-language-pack-ja",
-        "ms-python.autopep8",
-        "ms-vscode.live-server",
-        "ms-python.black-formatter",
-        "ms-python.flake8",
-        "ms-python.pylint",
-        "ms-python.python",
-        "ms-python.vscode-pylance",
-        "ms-toolsai.jupyter",
         "ms-vscode.cpptools-extension-pack",
+        "ms-vscode.live-server",
         "njpwerner.autodocstring",
-        "shd101wyy.markdown-preview-enhanced",
-        "trond-snekvik.simple-rst",
-        "vscjava.vscode-java-pack",
-        "yzhang.markdown-all-in-one",
+        "xaver.clang-format",
     ]
 }

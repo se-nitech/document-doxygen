@@ -2,14 +2,7 @@ FROM python:slim
 
 RUN apt -y update && apt -y install git
 
-# Java
-RUN apt -y install openjdk-25-jre openjdk-25-jdk
-
 # doxygen
-RUN apt -y install diffutils patch make doxygen
-
-# pandoc
-RUN apt -y install pandoc gcc \
-    && pip install rstcheck ipykernel esbonio
+RUN apt -y install gcc g++ diffutils patch make doxygen
 
 WORKDIR /mnt
