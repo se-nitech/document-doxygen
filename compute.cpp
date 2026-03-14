@@ -1,6 +1,5 @@
 // compute.cpp
 #include "compute.h"
-#include <cmath>
 
 /*
 ## @fn myadd(a, b)
