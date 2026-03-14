@@ -7,12 +7,10 @@
 #include "integration.h"
 
 /**
- * @fn mycompute(arg1, arg2, arg3)
- * @brief arg1とarg2の和もしくは積を計算する
- * @param   arg1 (int): 1つ目の引数
- * @param   arg2 (int): 2つ目の引数
- * @param   arg3 (str): "add"もしくは"mult"．"add"が指定されたらarg1 + arg2を，"mult"が指定されたらarg1 * arg2を返す
- * @return   int: arg1 + arg2 または arg1 * arg2
+ * @brief コマンドライン引数から整数2つと演算子を受け取り、計算結果を出力する
+ * @param argc 引数の個数
+ * @param argv 引数の配列
+ * @return 正常終了時は0、入力エラー時は1
  */
 int main(int argc, char *argv[]) {
 
